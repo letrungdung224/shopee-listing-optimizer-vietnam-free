@@ -1,2 +1,22 @@
-# shopee-listing-optimizer-vietnam-free
-Free version of the Shopee Listing Optimizer Vietnam skill. Pro version available on Agensi.
+# Shopee Listing Optimizer Vietnam — Free Starter
+
+Rewrite Shopee product listings for Vietnamese buyers: title, benefits, proof, FAQ and a pre-post price/stock check.
+
+**English:** A free starter edition by Le Trung Dung: the core workflow and checklist. The Pro edition on Agensi adds the full playbook, scoring rubric, templates, worked examples and a validator script.
+
+**Tiếng Việt:** Bản khởi đầu miễn phí của Lê Trung Dũng: quy trình cốt lõi và danh sách kiểm tra. Bản Pro trên Agensi có thêm playbook đầy đủ, thang điểm, mẫu biểu, ví dụ làm thật và script kiểm tra.
+
+## Core workflow
+1. Record the real current price, stock and sold count before writing
+2. Build the title from product + key spec + use case, no keyword stuffing
+3. Lead with the buyer problem, then three concrete benefits
+4. Add proof: real photos, dimensions, what is in the box
+5. Answer the five objections buyers ask in chat
+6. Re-check price and stock immediately before posting
+
+## Deliverables
+- Rewritten title and description
+- Five chat-ready objection answers
+- Pre-post price/stock checklist
+
+MIT licence. Contributions welcome — see CONTRIBUTING.md.
