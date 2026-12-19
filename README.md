@@ -20,3 +20,8 @@ Rewrite Shopee product listings for Vietnamese buyers: title, benefits, proof, F
 - Pre-post price/stock checklist
 
 MIT licence. Contributions welcome — see CONTRIBUTING.md.
+
+## Download
+
+`GITHUB-SHOPEE-LISTING-OPTIMIZER-VIETNAM-FREE-V1-1-3.zip` — the current free package (v1.1.3, clean audited build). Unzip it and use the `SKILL.md` inside with your AI agent.
+
